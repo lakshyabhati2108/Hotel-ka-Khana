@@ -143,6 +143,7 @@
         width: 380px;
         align-items: center;
         text-align: center; 
+        flex-basis: 50%;
     }
 
     .key-cards {

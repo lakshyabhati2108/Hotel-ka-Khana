@@ -77,6 +77,13 @@ header img {
     bottom: 20px;
 }
 
+.box-body .items:nth-child(3) img{
+    width: 200px;
+}
+.box-body .items:nth-child(4) img{
+    width: 200px;
+}
+
 .items button {
     font-size: 16px;
     padding: 10px 15px;

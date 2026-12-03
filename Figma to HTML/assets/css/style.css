@@ -29,7 +29,7 @@
     padding: 10px 0px;
 }
 
-.container-head div:nth-child(1) img{
+.container-head div:nth-child(1) img {
     max-width: 150px;
 }
 
@@ -248,28 +248,33 @@
     font-weight: 700;
     color: var(--primary);
 }
-.sec-3{
+
+.sec-3 {
     background: var(--BG-color);
     width: 100%;
     margin-top: 50px;
 }
-.key-highlight{
+
+.key-highlight {
     margin: auto;
     max-width: 1170px;
     padding: 20px 0px;
 }
-.key-highlight h2{
+
+.key-highlight h2 {
     font-size: 36px;
     line-height: 100%;
     font-weight: 700;
     padding: 25px 0px;
     gap: 20px;
 }
-.key-highlight p{
+
+.key-highlight p {
     font-size: 18px;
     line-height: 27px;
 }
-.key-cards{
+
+.key-cards {
     max-width: 1170px;
     margin: auto;
     display: flex;
@@ -277,7 +282,8 @@
     justify-content: space-between;
     padding: 25px 0px;
 }
-.cards{
+
+.cards {
     flex-basis: 30%;
     padding: 20px;
     display: flex;
@@ -289,15 +295,17 @@
     box-shadow: 0px 0px 10px rgba(0, 47, 88, 0.08);
 }
 
-.cards div:last-child h3{
+.cards div:last-child h3 {
     font-size: 20px;
     line-height: 26px;
 }
-.cards div:last-child p{
+
+.cards div:last-child p {
     font-size: 15px;
     line-height: 22px;
-} 
-.btn1 button{
+}
+
+.btn1 button {
     font-size: 20px;
     line-height: 28px;
     padding: 16px 48px;
@@ -307,13 +315,83 @@
     box-shadow: 0px 0px 10px rgba(16, 24, 40, 0.05);
     background: linear-gradient(270deg, var(--primary), var(--secondary));
     color: var(--white);
-    text-align: center;
-    align-items: center;
-    margin: auto;
     transition: 1s ease;
 }
 
-.btn1 button:hover{
+.btn1 button:hover {
     background: var(--white);
     color: var(--primary);
+}
+
+.btn1 {
+    text-align: center;
+}
+
+.sec-4 {
+    margin-top: 70px;
+}
+
+.certificate {
+    max-width: 1170px;
+    margin: auto;
+}
+
+.certi-left {
+    width: 50%;
+}
+
+.certi-left h2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 100%;
+    text-align: left;
+    padding: 20px 0px;
+}
+
+.certi-left p {
+    font-size: 18px;
+    line-height: 27px;
+    text-align: left;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.card-certi{
+    border-radius: 8px;
+    border: 1px solid rgba(242, 244, 247, 1);
+    box-shadow: 0px 0px 10px rgba(0, 47, 88, 0.08);
+    margin-top: 40px;
+}
+.card{
+    display: flex;
+    gap: 20px;
+    padding: 20px 0px;
+    justify-content: space-between;
+}
+
+.content-certi h4{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 100%;
+    padding: 10px 0px;
+}
+
+.content-certi p{
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.content-img img:nth-child(1){
+    padding: 20px;
+    position: absolute;
+}
+.content-img img:nth-child(2){
+    position: relative;
+    right: 27px;
+    top: 35px;
+    left: 33px;
 }
